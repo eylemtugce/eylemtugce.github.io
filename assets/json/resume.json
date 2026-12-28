@@ -135,15 +135,36 @@
     },
     {
       "name": "ML & Edge AI",
-      "keywords": ["PyTorch", "TensorFlow", "ONNX", "TensorRT", "MLflow", "DVC", "Weights & Biases", "TensorBoard"]
+      "keywords": [
+        "PyTorch",
+        "TensorFlow",
+        "ONNX",
+        "TensorRT",
+        "MLflow",
+        "DVC",
+        "Weights & Biases",
+        "TensorBoard"
+      ]
     },
     {
       "name": "Software & Tools",
-      "keywords": ["OpenCV", "Google Test", "Git", "SVN", "CI/CD", "Visual Studio Code"]
+      "keywords": [
+        "OpenCV",
+        "Google Test",
+        "Git",
+        "SVN",
+        "CI/CD",
+        "Visual Studio Code"
+      ]
     },
     {
       "name": "Platforms",
-      "keywords": ["NVIDIA Jetson Xavier NX/AGX", "NVIDIA Jetson Orin NX/AGX", "Linux", "Windows"]
+      "keywords": [
+        "NVIDIA Jetson Xavier NX/AGX",
+        "NVIDIA Jetson Orin NX/AGX",
+        "Linux",
+        "Windows"
+      ]
     }
   ],
   "languages": [
