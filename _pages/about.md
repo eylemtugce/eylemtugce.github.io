@@ -2,16 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Image and Signal Processing Engineer at MS Spektral | Ankara, Türkiye
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Ankara, Türkiye</p>
+    <p>e.t.guneyi@gmail.com</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -22,13 +21,17 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am Eylem Tuğçe Güneyi Beşcan, a Machine Learning & Computer Vision Engineer with 8+ years of software engineering experience and an MSc in Electrical and Electronics Engineering (Signal Processing) from Middle East Technical University (METU), supervised by Assoc. Prof. Elif Vural (thesis: *"Estimation of Time Varying Graph Signals with Graph ARMA Processes"*).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Currently, I work as an Image and Signal Processing Engineer at **MS Spektral** (Ankara, Türkiye, June 2026 – Present), focusing on automatic contamination detection in X-ray-based food inspection systems (experimenting with PatchCore and YOLOX for anomaly and object detection) and material discrimination algorithms for security cargo scanning systems.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Previously, I served as a Senior Software Engineer in Image Processing at **ESEN** (Dec 2018 – Aug 2025), where I built a PyTorch ML training framework (DVC, MLflow, Weights & Biases, TensorBoard), researched multimodal image registration, optimized embedded AI inference on NVIDIA Jetson platforms, developed image registration and visual odometry algorithms for the Gördes Vision-Based Navigation System, implemented W&B hyperparameter optimization for change detection models, and wrote Google Test unit tests integrated into CI/CD.
+
+Earlier in my career, I worked as an R&D Engineer at **Ortana** (July 2017 – Dec 2018), developing C++/OpenCV image processing, MOG background subtraction, and HOG/LBP/SVM object detection algorithms.
+
+I am a published researcher with work appearing in *Pattern Recognition*, *IEEE Transactions on Signal Processing*, *IEEE MLSP*, and *SIU*, and a patent applicant (Turkish Patent and Trademark Office Patent Application No. 2024/001671).
