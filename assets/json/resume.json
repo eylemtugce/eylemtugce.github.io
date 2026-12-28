@@ -89,10 +89,7 @@
       "startDate": "2012-09-01",
       "endDate": "2017-06-01",
       "score": "3.23/4.00",
-      "courses": [
-        "Digital Signal Processing",
-        "Data Structures"
-      ]
+      "courses": ["Digital Signal Processing", "Data Structures"]
     }
   ],
   "awards": [
@@ -135,36 +132,15 @@
     },
     {
       "name": "ML & Edge AI",
-      "keywords": [
-        "PyTorch",
-        "TensorFlow",
-        "ONNX",
-        "TensorRT",
-        "MLflow",
-        "DVC",
-        "Weights & Biases",
-        "TensorBoard"
-      ]
+      "keywords": ["PyTorch", "TensorFlow", "ONNX", "TensorRT", "MLflow", "DVC", "Weights & Biases", "TensorBoard"]
     },
     {
       "name": "Software & Tools",
-      "keywords": [
-        "OpenCV",
-        "Google Test",
-        "Git",
-        "SVN",
-        "CI/CD",
-        "Visual Studio Code"
-      ]
+      "keywords": ["OpenCV", "Google Test", "Git", "SVN", "CI/CD", "Visual Studio Code"]
     },
     {
       "name": "Platforms",
-      "keywords": [
-        "NVIDIA Jetson Xavier NX/AGX",
-        "NVIDIA Jetson Orin NX/AGX",
-        "Linux",
-        "Windows"
-      ]
+      "keywords": ["NVIDIA Jetson Xavier NX/AGX", "NVIDIA Jetson Orin NX/AGX", "Linux", "Windows"]
     }
   ],
   "languages": [
