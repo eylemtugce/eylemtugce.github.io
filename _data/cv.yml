@@ -1,10 +1,8 @@
 cv:
   name: Eylem Tuğçe Güneyi Beşcan
-  label: Machine Learning & Computer Vision Engineer
+  headline: Machine Learning & Computer Vision Engineer
   email: e.t.guneyi@gmail.com
   location: Ankara, Türkiye
-  image: ""
-  summary: "Machine Learning & Computer Vision Engineer with 8+ years of experience and an MSc. in Electrical and Electronics Engineering (Signal Processing). Experienced across X-ray, thermal (IR), electro-optical (EO), and video imagery, spanning classical computer vision to deep learning. Skilled in C++, Python, PyTorch, and TensorRT for embedded AI deployment on NVIDIA Jetson and reproducible ML workflows. Published researcher, patent applicant, and experienced in Agile methodologies."
 
   social_networks:
     - network: GitHub
@@ -13,6 +11,9 @@ cv:
       username: Eylem Tuğçe Güneyi
 
   sections:
+    Summary:
+      - "Machine Learning & Computer Vision Engineer with 8+ years of experience and an MSc. in Electrical and Electronics Engineering (Signal Processing). Experienced across X-ray, thermal (IR), electro-optical (EO), and video imagery, spanning classical computer vision to deep learning. Skilled in C++, Python, PyTorch, and TensorRT for embedded AI deployment on NVIDIA Jetson and reproducible ML workflows. Published researcher, patent applicant, and experienced in Agile methodologies."
+
     Experience:
       - company: MS Spektral
         position: Senior Image and Signal Processing Engineer
@@ -51,23 +52,24 @@ cv:
       - institution: Middle East Technical University (METU)
         location: Ankara, Türkiye
         area: Electrical and Electronics Engineering, Signal Processing
-        studyType: Master of Science
+        degree: Master of Science
         start_date: 2017
         end_date: 2021
-        score: "3.64/4.00"
-        courses: "Linear Algebra, Statistical Signal Processing, Optimization, Machine Learning, and Computer Vision"
         highlights:
+          - "GPA: 3.64/4.00"
+          - "Coursework: Linear Algebra, Statistical Signal Processing, Optimization, Machine Learning, and Computer Vision"
           - "Thesis: Estimation of Time Varying Graph Signals with Graph ARMA Processes"
           - "Supervisor: Assoc. Prof. Elif Vural"
 
       - institution: Middle East Technical University (METU)
         location: Ankara, Türkiye
         area: Electrical and Electronics Engineering, Telecommunications
-        studyType: Bachelor of Science
+        degree: Bachelor of Science
         start_date: 2012
         end_date: 2017
-        score: "3.23/4.00"
-        courses: "Digital Signal Processing, Data Structures"
+        highlights:
+          - "GPA: 3.23/4.00"
+          - "Coursework: Digital Signal Processing, Data Structures"
 
     Publications:
       - title: "Graph domain adaptation with localized graph signal representations"
@@ -76,8 +78,8 @@ cv:
           - E. T. Güneyi
           - C. Cengiz
           - E. Vural
-        publisher: "Pattern Recognition, p. 110628"
-        releaseDate: 2024
+        journal: "Pattern Recognition, p. 110628"
+        date: 2024
 
       - title: "Learning graph ARMA processes from time-vertex spectra"
         authors:
@@ -85,29 +87,29 @@ cv:
           - B. Yaldız
           - A. Canbolat
           - E. Vural
-        publisher: "IEEE Transactions on Signal Processing"
-        releaseDate: 2023
+        journal: "IEEE Transactions on Signal Processing"
+        date: 2023
 
       - title: "Learning parametric time-vertex graph processes from incomplete realizations"
         authors:
           - E. T. Güneyi
           - A. Canbolat
           - E. Vural
-        publisher: "2021 IEEE 31st international workshop on machine learning for signal processing (MLSP), IEEE, pp. 1–6"
-        releaseDate: 2021
+        journal: "2021 IEEE 31st international workshop on machine learning for signal processing (MLSP), IEEE, pp. 1–6"
+        date: 2021
 
       - title: "Estimation of time varying graph signals with graph arma processes"
         authors:
           - E. T. Güneyi
-        publisher: "Master Thesis, METU"
-        releaseDate: 2021
+        journal: "Master Thesis, METU"
+        date: 2021
 
       - title: "Investigation of stationarity for graph time series data sets"
         authors:
           - E. T. Güneyi
           - E. Vural
-        publisher: "2020 28th Signal Processing and Communications Applications Conference (SIU), IEEE, pp. 1–4"
-        releaseDate: 2020
+        journal: "2020 28th Signal Processing and Communications Applications Conference (SIU), IEEE, pp. 1–4"
+        date: 2020
 
       - title: "A method to enhance homogeneous distribution of matched features for image matching"
         authors:
@@ -117,8 +119,8 @@ cv:
           - U. M. Leloğlu
           - M. Yaman
           - E. T. Güneyi
-        publisher: "International Journal of Environment and Geoinformatics, vol. 7, no. 1, pp. 102–107"
-        releaseDate: 2019
+        journal: "International Journal of Environment and Geoinformatics, vol. 7, no. 1, pp. 102–107"
+        date: 2019
 
       - title: "Investigation of the effects of false matches and distribution of the matched keypoints on the pnp algorithm"
         authors:
@@ -128,8 +130,8 @@ cv:
           - U. M. Leloglu
           - M. Yaman
           - E. T. Güneyi
-        publisher: "Turkish National Photogrammetry and Remote Sensing Union Technical Symposium (TUFUAB)"
-        releaseDate: 2019
+        journal: "Turkish National Photogrammetry and Remote Sensing Union Technical Symposium (TUFUAB)"
+        date: 2019
 
       - title: "Comparison of image matching algorithms on satellite images taken in different seasons"
         authors:
@@ -139,8 +141,8 @@ cv:
           - U. M. Leloğlu
           - M. Yaman
           - E. T. Güneyi
-        publisher: "Turkish National Photogrammetry and Remote Sensing Union Technical Symposium (TUFUAB)"
-        releaseDate: 2019
+        journal: "Turkish National Photogrammetry and Remote Sensing Union Technical Symposium (TUFUAB)"
+        date: 2019
 
     Patents:
       - title: "Perspektif-N-Nokta Yönteminde Hata Miktarini Kestirmeye Yönelik Bir Sistem (A System for Estimating Error in Perspective-N-Point Method)"
@@ -149,51 +151,50 @@ cv:
           - M. Yaman
           - E. T. Güneyi Beşcan
           - U. M. Leloğlu
-        awarder: "Turkish Patent and Trademark Office"
         date: 2024
-        summary: "Patent Application No. 2024/001671"
+        journal: "Turkish Patent and Trademark Office"
+        summary: "Turkish Patent and Trademark Office — Patent Application No. 2024/001671"
 
     Awards:
-      - title: "KYK National Team Player Scholarship"
-        date: "2015-2017"
-        awarder: "KYK"
+      - name: "KYK National Team Player Scholarship"
+        start_date: 2015
+        end_date: 2017
+        summary: "KYK"
 
-      - title: "Under-21 Bridge National Team Player in 15th World Youth Team Championships"
+      - name: "Under-21 Bridge National Team Player in 15th World Youth Team Championships"
         date: 2014
-        awarder: "World Bridge Federation"
+        summary: "World Bridge Federation"
 
-      - title: "First Place with METU bridge women team in Türkiye University Bridge Women Teams Championships"
-        date: "2013-2014"
-        awarder: "Türkiye University Sports Federation"
+      - name: "First Place with METU bridge women team in Türkiye University Bridge Women Teams Championships"
+        start_date: 2013
+        end_date: 2014
+        summary: "Türkiye University Sports Federation"
 
-      - title: "Dean's high honour list (2 times), Dean's honour list (3 times)"
-        date: "2012-2017"
-        awarder: "Middle East Technical University (METU)"
+      - name: "Dean's high honour list (2 times), Dean's honour list (3 times)"
+        start_date: 2012
+        end_date: 2017
+        summary: "Middle East Technical University (METU)"
 
-      - title: "Graduated with rank 1 from Süleyman Demirel Anatolian High School"
+      - name: "Graduated with rank 1 from Süleyman Demirel Anatolian High School"
         date: 2012
-        awarder: "Süleyman Demirel Anatolian High School"
+        summary: "Süleyman Demirel Anatolian High School"
 
     Skills:
-      - name: Programming Languages
-        icon: fa-solid fa-code
-        keywords: "C/C++, Python, MATLAB, Lua"
+      - label: Programming Languages
+        details: "C/C++, Python, MATLAB, Lua"
 
-      - name: ML Platforms & Tools
-        icon: fa-solid fa-brain
-        keywords: "PyTorch, TensorFlow, MLflow, DVC, Weights & Biases, TensorBoard, ONNX, TensorRT"
+      - label: ML Platforms & Tools
+        details: "PyTorch, TensorFlow, MLflow, DVC, Weights & Biases, TensorBoard, ONNX, TensorRT"
 
-      - name: Software & Tools
-        icon: fa-solid fa-screwdriver-wrench
-        keywords: "Visual Studio Code, Git, SVN, OpenCV"
+      - label: Software & Tools
+        details: "Visual Studio Code, Git, SVN, OpenCV"
 
-      - name: Development Environments
-        icon: fa-solid fa-microchip
-        keywords: "Jetson Xavier NX/AGX, Jetson AGX Orin, Jetson Orin NX, Linux, Windows"
+      - label: Development Environments
+        details: "Jetson Xavier NX/AGX, Jetson AGX Orin, Jetson Orin NX, Linux, Windows"
 
     Languages:
-      - name: Turkish
-        summary: "Native"
+      - label: Turkish
+        details: "Native"
 
-      - name: English
-        summary: "Fluent"
+      - label: English
+        details: "Fluent"
