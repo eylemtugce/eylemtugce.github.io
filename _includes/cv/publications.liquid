@@ -14,7 +14,7 @@
         {% assign pub_title = entry.title | default: entry.name %}
         {% assign pub_venue = entry.publisher | default: entry.journal %}
         {% assign pub_url = entry.url %}
-        {% if pub_url == nil and entry.doi %}
+        {% if pub_url == null and entry.doi %}
           {% assign pub_url = 'https://doi.org/' | append: entry.doi %}
         {% endif %}
 
