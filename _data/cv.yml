@@ -3,6 +3,7 @@ cv:
   headline: Machine Learning & Computer Vision Engineer
   email: e.t.guneyi@gmail.com
   location: Ankara, Türkiye
+  website: https://eylemtugce.github.io
 
   social_networks:
     - network: GitHub
@@ -18,14 +19,14 @@ cv:
       - label: Programming Languages
         details: "C/C++, Python, MATLAB, Lua"
 
-      - label: ML Platforms & Tools
-        details: "PyTorch, TensorFlow, MLflow, DVC, Weights & Biases, TensorBoard, ONNX, TensorRT"
+      - label: ML & Computer Vision
+        details: "PyTorch, TensorFlow, OpenCV, ONNX, TensorRT, MLflow, DVC, Weights & Biases, TensorBoard"
 
       - label: Software & Tools
-        details: "Visual Studio Code, Git, SVN, OpenCV"
+        details: "Git, SVN, Google Test, CI/CD, Visual Studio Code"
 
       - label: Development Environments
-        details: "Jetson Xavier NX/AGX, Jetson AGX Orin, Jetson Orin NX, Linux, Windows"
+        details: "NVIDIA Jetson (AGX Orin, Orin NX, Xavier AGX/NX), Linux, Windows"
 
     Experience:
       - company: MS Spektral
@@ -82,7 +83,7 @@ cv:
         end_date: 2017
         highlights:
           - "GPA: 3.23/4.00"
-          - "Coursework: Digital Signal Processing, Data Structures"
+          - "Coursework: Digital Signal Processing and Data Structures"
 
     Publications:
       - title: "Graph domain adaptation with localized graph signal representations"
@@ -188,12 +189,12 @@ cv:
         end_date: 2014
         summary: "Türkiye University Sports Federation"
 
-      - name: "Dean's High Honour List (2 times), Dean's Honour List (3 times)"
+      - name: "Dean's High Honor List (2 times), Dean's Honor List (3 times)"
         start_date: 2012
         end_date: 2017
         summary: "Middle East Technical University (METU)"
 
-      - name: "Graduated with Rank 1 from Süleyman Demirel Anatolian High School"
+      - name: "Graduated with Rank 1 (Valedictorian)"
         date: 2012
         summary: "Süleyman Demirel Anatolian High School"
 
