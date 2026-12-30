@@ -13,7 +13,7 @@ cv:
 
   sections:
     Summary:
-      - "Machine Learning & Computer Vision Engineer with 8+ years of experience and an M.Sc. in Electrical and Electronics Engineering (Signal Processing). Experienced across X-ray, thermal (IR), electro-optical (EO), and video imagery, spanning classical computer vision to deep learning. Skilled in C++, Python, PyTorch, and TensorRT for embedded AI deployment on NVIDIA Jetson and reproducible ML workflows. Published researcher, patent applicant, and experienced in Agile methodologies."
+      - "Machine Learning & Computer Vision Engineer with 8+ years of experience and an M.Sc. in Electrical and Electronics Engineering (Signal Processing) from METU. Designs and develops image processing, classical computer vision, and deep learning algorithms across X-ray, thermal (IR), electro-optical (EO), and video imagery, from research prototyping in Python and PyTorch to C++/TensorRT optimization, reproducible ML pipelines, and NVIDIA Jetson deployment. Patent applicant with peer-reviewed publications in venues including *IEEE Transactions on Signal Processing* and *Pattern Recognition*."
 
     Skills:
       - label: Programming Languages
@@ -35,7 +35,7 @@ cv:
         start_date: 2026-06
         end_date: 2026-12
         highlights:
-          - "Worked on dual-energy X-ray contamination detection and calibration workflows for food and poultry inspection systems."
+          - "Worked on dual-energy X-ray calibration and contamination inspection workflows for food and poultry systems."
           - "Prototyped unsupervised anomaly and object detection models (PatchCore, YOLOX) for automatic contamination detection."
           - "Debugged X-ray image calibration and dual-energy material discrimination workflows for linear accelerator (LINAC) security cargo-scanning systems, implementing C++ fixes to support new field deployments and ongoing maintenance."
 
@@ -45,7 +45,7 @@ cv:
         start_date: 2018-12
         end_date: 2025-08
         highlights:
-          - "Designed a PyTorch machine learning training framework with full lifecycle support—including data versioning (DVC), experiment tracking (MLflow, Weights & Biases (W&B)), visualization (TensorBoard), and reproducible pipelines."
+          - "Designed a PyTorch machine learning training framework covering the full lifecycle, including data versioning (DVC), experiment tracking with MLflow and Weights & Biases (W&B), visualization (TensorBoard), and reproducible pipelines."
           - "Researched and developed multimodal thermal (IR) and electro-optical (EO) image registration algorithms for the Gördes Vision-Based Navigation System."
           - "Optimized deep learning image registration models for real-time embedded inference on NVIDIA Jetson platforms (AGX Orin, Orin NX, Xavier AGX, Xavier NX) using C++, ONNX, and TensorRT under strict onboard latency and compute constraints."
           - "Built a visual odometry algorithm in C++ using EO and thermal camera imagery for the Gördes Vision-Based Navigation System to improve GNSS-denied navigation performance."

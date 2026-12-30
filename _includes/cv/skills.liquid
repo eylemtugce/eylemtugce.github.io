@@ -4,7 +4,7 @@
 
 <div class="card-text font-weight-light">
   {% for entry in entries %}
-    <div class="skill-item">
+    <div class="skill-item" style="padding: 0.5rem 0">
       {% if entry.icon %}
         <i class="{{ entry.icon }}"></i>
       {% endif %}
@@ -25,9 +25,3 @@
     </div>
   {% endfor %}
 </div>
-
-<style>
-  .skill-item {
-    padding: 0.5rem 0;
-  }
-</style>

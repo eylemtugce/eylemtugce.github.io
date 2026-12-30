@@ -1,5 +1,5 @@
 {% comment %}
-  Local override of al_folio_cv experience entry renderer that collapses same-year ranges
+  Local override of al_folio_cv experience entry renderer that shows YYYY.MM for same-year ranges with distinct months
   Handles both:
   - RenderCV: company, position, start_date, end_date, location, url, summary, highlights
   - JSONResume: name, position, startDate, endDate, location, url, summary, highlights
@@ -29,11 +29,24 @@
           {% assign point_date = point_date | strip %}
 
           {% if start_date != '' %}
-            {% comment %} Extract year only from dates like "1933-01-01" or just use "1933" as is {% endcomment %}
-            {% assign startDate = start_date | split: '-' | first %}
-            {% assign endDate = end_date | split: '-' | first | default: 'Present' %}
+            {% comment %} Show YYYY.MM range for same-year roles with distinct months, otherwise year-only {% endcomment %}
+            {% assign start_parts = start_date | split: '-' %}
+            {% assign end_parts = end_date | split: '-' %}
+            {% assign startDate = start_parts[0] %}
+            {% assign endDate = end_parts[0] | default: 'Present' %}
             {% if endDate == startDate %}
-              {% assign date = startDate %}
+              {% if start_parts.size > 1 and end_parts.size > 1 and start_parts[1] != end_parts[1] %}
+                {% assign date = startDate
+                  | append: '.'
+                  | append: start_parts[1]
+                  | append: ' - '
+                  | append: endDate
+                  | append: '.'
+                  | append: end_parts[1]
+                %}
+              {% else %}
+                {% assign date = startDate %}
+              {% endif %}
             {% else %}
               {% assign date = startDate | append: ' - ' | append: endDate %}
             {% endif %}

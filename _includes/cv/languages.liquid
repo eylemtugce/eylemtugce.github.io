@@ -4,7 +4,7 @@
 
 <div class="card-text font-weight-light">
   {% for entry in entries %}
-    <div class="language-item">
+    <div class="language-item" style="padding: 0.5rem 0">
       {% if entry.icon %}
         <i class="{{ entry.icon }}"></i>
       {% endif %}
@@ -14,9 +14,3 @@
     </div>
   {% endfor %}
 </div>
-
-<style>
-  .language-item {
-    padding: 0.5rem 0;
-  }
-</style>
