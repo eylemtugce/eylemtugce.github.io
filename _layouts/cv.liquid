@@ -179,22 +179,30 @@ layout: default
           {% assign exp = cv.sections.Experience | default: empty_array %}
           {% assign vol = cv.sections.Volunteer | default: empty_array %}
           {% assign combined_experience = exp | concat: vol | al_cv_sort_by_date %}
-          {% if combined_experience.size > 0 %}
-            <a class="anchor" id="experience"></a>
-            <div class="card mt-3 p-3">
-              <h3 class="card-title font-weight-medium">Experience</h3>
-              <div>
-                {% assign entries = combined_experience %}
-                {% include cv/experience.liquid %}
-              </div>
-            </div>
-          {% endif %}
 
           {% for section_pair in cv.sections %}
             {% assign section_title = section_pair[0] %}
             {% assign section_entries = section_pair[1] %}
 
-            {% if section_title == 'Summary' or section_title == 'Experience' or section_title == 'Volunteer' %}
+            {% if section_title == 'Summary' %}
+              {% continue %}
+            {% endif %}
+
+            <!-- Experience (merged with Volunteer) renders at the position of whichever key comes first in cv.yml -->
+            {% if section_title == 'Volunteer' and exp.size > 0 %}
+              {% continue %}
+            {% endif %}
+            {% if section_title == 'Experience' or section_title == 'Volunteer' %}
+              {% if combined_experience.size > 0 %}
+                <a class="anchor" id="experience"></a>
+                <div class="card mt-3 p-3">
+                  <h3 class="card-title font-weight-medium">Experience</h3>
+                  <div>
+                    {% assign entries = combined_experience %}
+                    {% include cv/experience.liquid %}
+                  </div>
+                </div>
+              {% endif %}
               {% continue %}
             {% endif %}
 

@@ -14,6 +14,19 @@ cv:
     Summary:
       - "Machine Learning & Computer Vision Engineer with 8+ years of experience and an M.Sc. in Electrical and Electronics Engineering (Signal Processing). Experienced across X-ray, thermal (IR), electro-optical (EO), and video imagery, spanning classical computer vision to deep learning. Skilled in C++, Python, PyTorch, and TensorRT for embedded AI deployment on NVIDIA Jetson and reproducible ML workflows. Published researcher, patent applicant, and experienced in Agile methodologies."
 
+    Skills:
+      - label: Programming Languages
+        details: "C/C++, Python, MATLAB, Lua"
+
+      - label: ML Platforms & Tools
+        details: "PyTorch, TensorFlow, MLflow, DVC, Weights & Biases, TensorBoard, ONNX, TensorRT"
+
+      - label: Software & Tools
+        details: "Visual Studio Code, Git, SVN, OpenCV"
+
+      - label: Development Environments
+        details: "Jetson Xavier NX/AGX, Jetson AGX Orin, Jetson Orin NX, Linux, Windows"
+
     Experience:
       - company: MS Spektral
         position: Senior Image and Signal Processing Engineer
@@ -178,19 +191,6 @@ cv:
       - name: "Graduated with Rank 1 from Süleyman Demirel Anatolian High School"
         date: 2012
         summary: "Süleyman Demirel Anatolian High School"
-
-    Skills:
-      - label: Programming Languages
-        details: "C/C++, Python, MATLAB, Lua"
-
-      - label: ML Platforms & Tools
-        details: "PyTorch, TensorFlow, MLflow, DVC, Weights & Biases, TensorBoard, ONNX, TensorRT"
-
-      - label: Software & Tools
-        details: "Visual Studio Code, Git, SVN, OpenCV"
-
-      - label: Development Environments
-        details: "Jetson Xavier NX/AGX, Jetson AGX Orin, Jetson Orin NX, Linux, Windows"
 
     Languages:
       - label: Turkish
