@@ -28,7 +28,7 @@ latest_posts:
 
 I am Eylem Tuğçe Güneyi Beşcan, a Machine Learning & Computer Vision Engineer with 8+ years of experience. I hold an M.Sc. (Signal Processing) and a B.Sc. in Electrical and Electronics Engineering from Middle East Technical University (METU).
 
-My work focuses on designing and developing image processing, classical computer vision, and deep learning algorithms across X-ray, thermal (IR), electro-optical (EO), and video imagery, from research prototyping in Python and PyTorch to C++/TensorRT optimization, reproducible ML pipelines, and NVIDIA Jetson deployment. I am also a patent applicant with peer-reviewed publications in venues including _IEEE Transactions on Signal Processing_ and _Pattern Recognition_. Full details on my experience, education, and publications can be found in my [CV](/cv/).
+My work focuses on designing and developing image processing, classical computer vision, and deep learning algorithms across X-ray, thermal (IR), electro-optical (EO), and video imagery, from research prototyping in Python and PyTorch to C++/TensorRT optimization, reproducible ML pipelines, and NVIDIA Jetson deployment. I am also a patent applicant with peer-reviewed publications in venues including IEEE Transactions on Signal Processing and Elsevier Pattern Recognition. Full details on my experience, education, and publications can be found in my [CV](/cv/).
 
 <style>
   .post article > .clearfix {

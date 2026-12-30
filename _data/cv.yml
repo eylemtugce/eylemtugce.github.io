@@ -15,7 +15,7 @@ cv:
 
   sections:
     Summary:
-      - "Machine Learning & Computer Vision Engineer with 8+ years of experience and an M.Sc. in Electrical and Electronics Engineering (Signal Processing) from METU. Designs and develops image processing, classical computer vision, and deep learning algorithms across X-ray, thermal (IR), electro-optical (EO), and video imagery, from research prototyping in Python and PyTorch to C++/TensorRT optimization, reproducible ML pipelines, and NVIDIA Jetson deployment. Patent applicant with peer-reviewed publications in venues including *IEEE Transactions on Signal Processing* and *Pattern Recognition*."
+      - "Machine Learning & Computer Vision Engineer with 8+ years of experience and an M.Sc. in Electrical and Electronics Engineering (Signal Processing) from METU. Designs and develops image processing, classical computer vision, and deep learning algorithms across X-ray, thermal (IR), electro-optical (EO), and video imagery, from research prototyping in Python and PyTorch to C++/TensorRT optimization, reproducible ML pipelines, and NVIDIA Jetson deployment. Patent applicant with peer-reviewed publications in venues including IEEE Transactions on Signal Processing and Elsevier Pattern Recognition."
 
     Skills:
       - label: Programming Languages
