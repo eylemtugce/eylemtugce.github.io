@@ -3,7 +3,35 @@ design:
   theme: classic
   page:
     size: a4
+    top_margin: 0.48in
+    bottom_margin: 0.48in
+    left_margin: 0.5in
+    right_margin: 0.5in
     show_footer: true
     show_top_note: false
+  typography:
+    line_spacing: 0.55em
+    font_size:
+      body: 9.3pt
+      name: 25pt
+      headline: 9.5pt
+      connections: 8.5pt
+      section_titles: 11.5pt
+  header:
+    space_below_name: 0.35cm
+    space_below_headline: 0.3cm
+    space_below_connections: 0.35cm
+    connections:
+      space_between_connections: 0.35cm
+  section_titles:
+    space_above: 0.32cm
+    space_below: 0.2cm
   sections:
+    space_between_regular_entries: 0.65em
+    space_between_text_based_entries: 0.35em
     show_time_spans_in: []
+  entries:
+    date_and_location_width: 3.6cm
+  templates:
+    normal_entry:
+      main_column: "**NAME** — SUMMARY\nHIGHLIGHTS"
