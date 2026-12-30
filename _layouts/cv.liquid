@@ -49,7 +49,9 @@ layout: default
           {% assign cv = site.data.cv.cv %}
 
           <!-- Header/Contact Information -->
-          {% if cv.name or cv.label or cv.location or cv.email or cv.phone or cv.website %}
+          {% assign professional_title = cv.label | default: cv.headline %}
+          {% if cv.name or professional_title or cv.location or cv.address or cv.email or cv.phone or cv.website or cv.social_networks %}
+            <a class="anchor" id="contact-information"></a>
             <div class="card mt-3 p-3">
               <h3 class="card-title font-weight-medium">Contact Information</h3>
               <table class="table table-cv table-sm table-borderless">
@@ -59,10 +61,10 @@ layout: default
                     <td class="p-1 pl-2 font-weight-light">{{ cv.name }}</td>
                   </tr>
                 {% endif %}
-                {% if cv.label %}
+                {% if professional_title %}
                   <tr>
                     <td class="p-1 pr-2 font-weight-bold"><b>Professional Title</b></td>
-                    <td class="p-1 pl-2 font-weight-light">{{ cv.label }}</td>
+                    <td class="p-1 pl-2 font-weight-light">{{ professional_title }}</td>
                   </tr>
                 {% endif %}
                 {% if cv.email %}
@@ -87,14 +89,57 @@ layout: default
                       {% if cv.address.postalCode %}{{ cv.address.postalCode }}{% endif %}
                     </td>
                   </tr>
+                {% elsif cv.location %}
+                  <tr>
+                    <td class="p-1 pr-2 font-weight-bold"><b>Location</b></td>
+                    <td class="p-1 pl-2 font-weight-light">{{ cv.location }}</td>
+                  </tr>
                 {% endif %}
                 {% if cv.website %}
                   <tr>
                     <td class="p-1 pr-2 font-weight-bold"><b>Website</b></td>
                     <td class="p-1 pl-2 font-weight-light">
-                      <a href="{{ cv.website }}" target="_blank">{{ cv.website }}</a>
+                      <a href="{{ cv.website }}" target="_blank" rel="noopener noreferrer">{{ cv.website }}</a>
                     </td>
                   </tr>
+                {% endif %}
+                {% if cv.social_networks %}
+                  {% for net in cv.social_networks %}
+                    {% if net.network and net.username %}
+                      <tr>
+                        <td class="p-1 pr-2 font-weight-bold">
+                          <b>{{ net.network }}</b>
+                        </td>
+                        <td class="p-1 pl-2 font-weight-light">
+                          {% if net.network == 'GitHub' %}
+                            <a href="https://github.com/{{ net.username }}" target="_blank" rel="noopener noreferrer">{{ net.username }}</a>
+                          {% elsif net.network == 'LinkedIn' %}
+                            <a href="https://www.linkedin.com/in/{{ net.username }}" target="_blank" rel="noopener noreferrer">{{ net.username }}</a>
+                          {% elsif net.network == 'ORCID' %}
+                            <a href="https://orcid.org/{{ net.username }}" target="_blank" rel="noopener noreferrer">{{ net.username }}</a>
+                          {% elsif net.network == 'Google Scholar' %}
+                            {% if net.username contains ' ' %}
+                              <a
+                                href="https://scholar.google.com/scholar?q={{ net.username | uri_escape }}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                              >
+                                {{- net.username -}}
+                              </a>
+                            {% else %}
+                              <a href="https://scholar.google.com/citations?user={{ net.username }}" target="_blank" rel="noopener noreferrer">
+                                {{- net.username -}}
+                              </a>
+                            {% endif %}
+                          {% elsif net.url %}
+                            <a href="{{ net.url }}" target="_blank" rel="noopener noreferrer">{{ net.username }}</a>
+                          {% else %}
+                            {{ net.username }}
+                          {% endif %}
+                        </td>
+                      </tr>
+                    {% endif %}
+                  {% endfor %}
                 {% endif %}
               </table>
             </div>
@@ -102,9 +147,24 @@ layout: default
 
           <!-- Summary -->
           {% if cv.summary %}
+            <a class="anchor" id="summary"></a>
             <div class="card mt-3 p-3">
-              <h3 class="card-title font-weight-medium">Professional Summary</h3>
-              <p>{{ cv.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+              <h3 class="card-title font-weight-medium">Summary</h3>
+              <p class="card-text font-weight-light">{{ cv.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+            </div>
+          {% elsif cv.sections.Summary %}
+            <a class="anchor" id="summary"></a>
+            <div class="card mt-3 p-3">
+              <h3 class="card-title font-weight-medium">Summary</h3>
+              <div class="card-text font-weight-light">
+                {% for entry in cv.sections.Summary %}
+                  {% if entry.bullet %}
+                    <p>{{ entry.bullet | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+                  {% else %}
+                    <p>{{ entry | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+                  {% endif %}
+                {% endfor %}
+              </div>
             </div>
           {% endif %}
 
@@ -128,7 +188,7 @@ layout: default
             {% assign section_title = section_pair[0] %}
             {% assign section_entries = section_pair[1] %}
 
-            {% if section_title == 'Experience' or section_title == 'Volunteer' %}
+            {% if section_title == 'Summary' or section_title == 'Experience' or section_title == 'Volunteer' %}
               {% continue %}
             {% endif %}
 
@@ -177,6 +237,8 @@ layout: default
                       <div class="card-text font-weight-light">
                         <strong>{{ entry.label }}:</strong> {{ entry.details }}
                       </div>
+                    {% else %}
+                      <p class="card-text font-weight-light">{{ entry | markdownify | remove: '<p>' | remove: '</p>' }}</p>
                     {% endif %}
                   {% endfor %}
                 {% endif %}

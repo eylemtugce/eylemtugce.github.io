@@ -1,0 +1,22 @@
+{% comment %}
+  Unified languages entry renderer for both RenderCV (label/details or name/summary) and JSONResume (language/fluency) formats
+{% endcomment %}
+
+<div class="card-text font-weight-light">
+  {% for entry in entries %}
+    <div class="language-item">
+      {% if entry.icon %}
+        <i class="{{ entry.icon }}"></i>
+      {% endif %}
+      {% assign lang_name = entry.name | default: entry.language | default: entry.label %}
+      {% assign fluency = entry.summary | default: entry.fluency | default: entry.details %}
+      <strong>{{ lang_name }}:</strong> {{ fluency }}
+    </div>
+  {% endfor %}
+</div>
+
+<style>
+  .language-item {
+    padding: 0.5rem 0;
+  }
+</style>

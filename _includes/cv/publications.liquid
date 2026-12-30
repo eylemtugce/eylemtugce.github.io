@@ -1,0 +1,86 @@
+{% comment %}
+  Unified publications entry renderer for both RenderCV (title, authors, journal, date, doi) and JSONResume (name, publisher, releaseDate, summary) formats
+{% endcomment %}
+
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for entry in entries %}
+    <li class="list-group-item">
+      <div class="row">
+        {% capture pub_date %}
+          {% if entry.releaseDate %}{{ entry.releaseDate }}{% elsif entry.date %}{{ entry.date }}{% endif %}
+        {% endcapture %}
+        {% assign pub_date = pub_date | strip %}
+
+        {% assign pub_title = entry.title | default: entry.name %}
+        {% assign pub_venue = entry.publisher | default: entry.journal %}
+        {% assign pub_url = entry.url %}
+        {% if pub_url == nil and entry.doi %}
+          {% assign pub_url = 'https://doi.org/' | append: entry.doi %}
+        {% endif %}
+
+        {% if pub_date != '' %}
+          <div class="col-xs-2 col-sm-2 col-md-2 text-center">
+            <table class="table-cv">
+              <tbody>
+                <tr>
+                  <td>
+                    <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">
+                      {{- pub_date | split: '-' | slice: 0, 1 | join: '' -}}
+                    </span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+            {% if pub_url and pub_title %}
+              <h6 class="title font-weight-bold ml-1 ml-md-4">
+                <a href="{{ pub_url }}" target="_blank" rel="noopener noreferrer">{{ pub_title }}</a>
+              </h6>
+            {% elsif pub_title %}
+              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ pub_title }}</h6>
+            {% endif %}
+
+            {% if entry.authors %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.authors | join: ', ' }}</h6>
+            {% endif %}
+
+            {% if pub_venue %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">
+                <em>{{ pub_venue }}</em>
+              </h6>
+            {% endif %}
+
+            {% if entry.summary %}
+              <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+            {% endif %}
+          </div>
+        {% else %}
+          <div class="col-xs-12 col-sm-12 col-md-12">
+            {% if pub_url and pub_title %}
+              <h6 class="title font-weight-bold ml-1 ml-md-4">
+                <a href="{{ pub_url }}" target="_blank" rel="noopener noreferrer">{{ pub_title }}</a>
+              </h6>
+            {% elsif pub_title %}
+              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ pub_title }}</h6>
+            {% endif %}
+
+            {% if entry.authors %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.authors | join: ', ' }}</h6>
+            {% endif %}
+
+            {% if pub_venue %}
+              <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">
+                <em>{{ pub_venue }}</em>
+              </h6>
+            {% endif %}
+
+            {% if entry.summary %}
+              <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,33 @@
+{% comment %}
+  Unified skills entry renderer for both RenderCV (label/details) and JSONResume (name/keywords) formats
+{% endcomment %}
+
+<div class="card-text font-weight-light">
+  {% for entry in entries %}
+    <div class="skill-item">
+      {% if entry.icon %}
+        <i class="{{ entry.icon }}"></i>
+      {% endif %}
+      {% assign skill_label = entry.name | default: entry.label %}
+      {% if skill_label %}
+        <strong>
+          {{- skill_label -}}
+          {%- if entry.level %} ({{ entry.level }}){% endif %}:</strong
+        >
+      {% endif %}
+      {% if entry.keywords %}
+        {% for keyword in entry.keywords %}
+          {%- if forloop.last %} {{ keyword }}{% else %} {{ keyword }},{% endif -%}
+        {% endfor %}
+      {% elsif entry.details %}
+        {{ entry.details | markdownify | remove: '<p>' | remove: '</p>' }}
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>
+
+<style>
+  .skill-item {
+    padding: 0.5rem 0;
+  }
+</style>

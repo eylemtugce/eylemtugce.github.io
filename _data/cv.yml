@@ -12,7 +12,7 @@ cv:
 
   sections:
     Summary:
-      - "Machine Learning & Computer Vision Engineer with 8+ years of experience and an MSc. in Electrical and Electronics Engineering (Signal Processing). Experienced across X-ray, thermal (IR), electro-optical (EO), and video imagery, spanning classical computer vision to deep learning. Skilled in C++, Python, PyTorch, and TensorRT for embedded AI deployment on NVIDIA Jetson and reproducible ML workflows. Published researcher, patent applicant, and experienced in Agile methodologies."
+      - "Machine Learning & Computer Vision Engineer with 8+ years of experience and an M.Sc. in Electrical and Electronics Engineering (Signal Processing). Experienced across X-ray, thermal (IR), electro-optical (EO), and video imagery, spanning classical computer vision to deep learning. Skilled in C++, Python, PyTorch, and TensorRT for embedded AI deployment on NVIDIA Jetson and reproducible ML workflows. Published researcher, patent applicant, and experienced in Agile methodologies."
 
     Experience:
       - company: MS Spektral
@@ -98,7 +98,7 @@ cv:
         journal: "2021 IEEE 31st international workshop on machine learning for signal processing (MLSP), IEEE, pp. 1–6"
         date: 2021
 
-      - title: "Estimation of time varying graph signals with graph arma processes"
+      - title: "Estimation of time varying graph signals with graph ARMA processes"
         authors:
           - E. T. Güneyi
         journal: "Master Thesis, METU"
@@ -114,7 +114,7 @@ cv:
       - title: "A method to enhance homogeneous distribution of matched features for image matching"
         authors:
           - B. Gülmez
-          - F. Demirtas
+          - F. Demirtaş
           - İ. Yıldırım
           - U. M. Leloğlu
           - M. Yaman
@@ -122,12 +122,12 @@ cv:
         journal: "International Journal of Environment and Geoinformatics, vol. 7, no. 1, pp. 102–107"
         date: 2019
 
-      - title: "Investigation of the effects of false matches and distribution of the matched keypoints on the pnp algorithm"
+      - title: "Investigation of the effects of false matches and distribution of the matched keypoints on the PnP algorithm"
         authors:
-          - F. Demirtas
-          - B. Gulmez
-          - I. Yildirim
-          - U. M. Leloglu
+          - F. Demirtaş
+          - B. Gülmez
+          - İ. Yıldırım
+          - U. M. Leloğlu
           - M. Yaman
           - E. T. Güneyi
         journal: "Turkish National Photogrammetry and Remote Sensing Union Technical Symposium (TUFUAB)"
@@ -145,7 +145,7 @@ cv:
         date: 2019
 
     Patents:
-      - title: "Perspektif-N-Nokta Yönteminde Hata Miktarini Kestirmeye Yönelik Bir Sistem (A System for Estimating Error in Perspective-N-Point Method)"
+      - title: "Perspektif-N-Nokta Yönteminde Hata Miktarını Kestirmeye Yönelik Bir Sistem (A System for Estimating Error in Perspective-N-Point Method)"
         authors:
           - R. T. Albayrak
           - M. Yaman
@@ -153,7 +153,7 @@ cv:
           - U. M. Leloğlu
         date: 2024
         journal: "Turkish Patent and Trademark Office"
-        summary: "Turkish Patent and Trademark Office — Patent Application No. 2024/001671"
+        summary: "Patent Application No. 2024/001671"
 
     Awards:
       - name: "KYK National Team Player Scholarship"
@@ -165,17 +165,17 @@ cv:
         date: 2014
         summary: "World Bridge Federation"
 
-      - name: "First Place with METU bridge women team in Türkiye University Bridge Women Teams Championships"
+      - name: "First Place with METU Bridge Women Team in Türkiye University Bridge Women Teams Championships"
         start_date: 2013
         end_date: 2014
         summary: "Türkiye University Sports Federation"
 
-      - name: "Dean's high honour list (2 times), Dean's honour list (3 times)"
+      - name: "Dean's High Honour List (2 times), Dean's Honour List (3 times)"
         start_date: 2012
         end_date: 2017
         summary: "Middle East Technical University (METU)"
 
-      - name: "Graduated with rank 1 from Süleyman Demirel Anatolian High School"
+      - name: "Graduated with Rank 1 from Süleyman Demirel Anatolian High School"
         date: 2012
         summary: "Süleyman Demirel Anatolian High School"
 

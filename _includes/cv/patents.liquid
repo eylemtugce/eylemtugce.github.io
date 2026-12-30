@@ -38,9 +38,10 @@
               <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.authors | join: ', ' }}</h6>
             {% endif %}
 
-            {% if entry.awarder %}
+            {% assign patent_office = entry.awarder | default: entry.journal %}
+            {% if patent_office %}
               <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">
-                <em>{{ entry.awarder }}</em>
+                <em>{{ patent_office }}</em>
               </h6>
             {% endif %}
 
@@ -62,9 +63,10 @@
               <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.authors | join: ', ' }}</h6>
             {% endif %}
 
-            {% if entry.awarder %}
+            {% assign patent_office = entry.awarder | default: entry.journal %}
+            {% if patent_office %}
               <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">
-                <em>{{ entry.awarder }}</em>
+                <em>{{ patent_office }}</em>
               </h6>
             {% endif %}
 
