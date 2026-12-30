@@ -13,6 +13,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: render-cv-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   rendercv:
     name: RenderCV
@@ -48,7 +51,7 @@ jobs:
           if [ -n "$design" ]; then extra_args="$extra_args --design $design"; fi
           if [ -n "$locale" ]; then extra_args="$extra_args --locale-catalog $locale"; fi
           rendercv render $cv_file --settings $settings $extra_args
-          rm assets/rendercv/rendercv_output/*.typ
+          rm -f assets/rendercv/rendercv_output/*.typ
       - name: Upload rendercv_output as an artifact
         uses: actions/upload-artifact@v7
         with:
@@ -59,5 +62,9 @@ jobs:
           git config --global user.name "${{ github.actor }}"
           git config --global user.email "${{ github.actor }}@users.noreply.github.com"
           git add -A
+          if git diff --cached --quiet; then
+            echo "No CV PDF changes to commit."
+            exit 0
+          fi
           git commit -m "chore: render the latest CV"
           git push
