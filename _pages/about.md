@@ -6,7 +6,7 @@ subtitle: Machine Learning & Computer Vision Engineer | Ankara, Türkiye
 
 profile:
   align: right
-  image: Eylem-Gueneyi.png
+  image: GEM_PHOTO_AF35B54B-D488-4418-B029-D674572DF40D_L0_001_94D0DFD5-4574-4405-9BAC-EC058F14CE63_Eylem-Gueneyi.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Ankara, Türkiye</p>
