@@ -13,7 +13,7 @@ profile:
     <p><a href="mailto:e.t.guneyi@gmail.com">e.t.guneyi@gmail.com</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: false # includes social icons at the bottom of the page
+social: true # includes social icons at the bottom of the page
 
 announcements:
   enabled: false # includes a list of news items
@@ -45,5 +45,13 @@ My work focuses on designing and developing image processing, classical computer
     .profile {
       width: 22%; /* default is 30% — adjust % or px (e.g. 200px) */
     }
+  }
+
+  .social .contact-icons {
+    font-size: 2rem; /* default is 4rem */
+  }
+
+  .social .contact-icons a {
+    margin: 0 0.35rem;
   }
 </style>
