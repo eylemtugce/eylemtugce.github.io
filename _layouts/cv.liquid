@@ -127,8 +127,14 @@ layout: default
                                 {{- net.username -}}
                               </a>
                             {% else %}
+                              {% assign scholar_label = net.username %}
+                              {% if site.scholar.first_name.first and site.scholar.last_name.first %}
+                                {% assign scholar_label = site.scholar.first_name.first | append: ' ' | append: site.scholar.last_name.first %}
+                              {% elsif cv.name %}
+                                {% assign scholar_label = cv.name %}
+                              {% endif %}
                               <a href="https://scholar.google.com/citations?user={{ net.username }}" target="_blank" rel="noopener noreferrer">
-                                {{- net.username -}}
+                                {{- scholar_label -}}
                               </a>
                             {% endif %}
                           {% elsif net.url %}
